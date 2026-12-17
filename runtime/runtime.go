@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // Runtime provides chain wiring and runtime dependencies for VMs.

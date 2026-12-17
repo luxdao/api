@@ -4,8 +4,8 @@
 package warp
 
 import (
-	"github.com/luxfi/api/types"
-	"github.com/luxfi/ids"
+	"lux.network/api/types"
+	"lux.network/ids"
 )
 
 type PublishBlockchainArgs struct {

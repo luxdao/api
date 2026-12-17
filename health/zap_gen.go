@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	types "github.com/luxfi/api/types"
+	types "lux.network/api/types"
 	zap "github.com/zap-proto/go"
 )
 

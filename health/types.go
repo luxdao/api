@@ -19,7 +19,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/api/types"
+	"lux.network/api/types"
 )
 
 // APIReply is the response for Readiness, Health, and Liveness.

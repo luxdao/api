@@ -15,8 +15,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/luxfi/api/types"
-	"github.com/luxfi/ids"
+	"lux.network/api/types"
+	"lux.network/ids"
 )
 
 // AliasArgs are the arguments for calling Alias.

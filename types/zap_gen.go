@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"strings"
 
-	formatting "github.com/luxfi/formatting"
+	formatting "lux.network/formatting"
 	zap "github.com/zap-proto/go"
 )
 

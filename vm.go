@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/consensus/runtime"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/runtime"
+	"lux.network/ids"
 )
 
 // VM is the minimal interface that all VMs must implement.

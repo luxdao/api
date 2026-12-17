@@ -6,8 +6,8 @@ package types
 import (
 	"encoding/json"
 
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/ids"
+	"lux.network/formatting"
+	"lux.network/ids"
 )
 
 // EmptyReply indicates that an api doesn't have a response to return.

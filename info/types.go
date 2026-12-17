@@ -17,8 +17,8 @@ import (
 	"encoding/json"
 	"slices"
 
-	"github.com/luxfi/api/types"
-	"github.com/luxfi/ids"
+	"lux.network/api/types"
+	"lux.network/ids"
 )
 
 // PeerInfo is the JSON wire shape for a peer in the Peers RPC reply. It is

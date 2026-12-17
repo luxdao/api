@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"strings"
 
-	types "github.com/luxfi/api/types"
-	ids "github.com/luxfi/ids"
+	types "lux.network/api/types"
+	ids "lux.network/ids"
 	zap "github.com/zap-proto/go"
 )
 

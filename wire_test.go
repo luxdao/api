@@ -19,11 +19,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/api/admin"
-	"github.com/luxfi/api/health"
-	"github.com/luxfi/api/info"
-	"github.com/luxfi/api/types"
-	"github.com/luxfi/ids"
+	"lux.network/api/admin"
+	"lux.network/api/health"
+	"lux.network/api/info"
+	"lux.network/api/types"
+	"lux.network/ids"
 )
 
 func id(b byte) ids.ID { return ids.ID{0: b} }

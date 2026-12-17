@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/ids"
+	"lux.network/formatting"
+	"lux.network/ids"
 )
 
 // These are the shapes every chain's RPC answers in, and each of them holds an
